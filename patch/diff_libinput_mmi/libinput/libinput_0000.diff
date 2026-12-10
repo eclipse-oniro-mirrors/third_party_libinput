@@ -11,9 +11,9 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-diff -Naur ob/export_include/libinput.h ub/export_include/libinput.h
---- ob/export_include/libinput.h	2026-11-20 09:00:01.850109075 +0800
-+++ ub/export_include/libinput.h	2026-11-20 08:59:55.206029741 +0800
+diff -Naur old/export_include/libinput.h new/export_include/libinput.h
+--- old/export_include/libinput.h	2026-12-09 15:44:37.895730300 +0800
++++ new/export_include/libinput.h	2026-12-09 15:45:08.180103900 +0800
 @@ -196,6 +196,23 @@
  	LIBINPUT_DEVICE_CAP_TABLET_PAD = 4,
  	LIBINPUT_DEVICE_CAP_GESTURE = 5,
@@ -1123,9 +1123,9 @@ diff -Naur ob/export_include/libinput.h ub/export_include/libinput.h
  #endif
  #endif /* LIBINPUT_H */
 +
-diff -Naur ob/hm_src/hm_missing.c ub/hm_src/hm_missing.c
---- ob/hm_src/hm_missing.c	1970-01-01 08:00:00.000000000 +0800
-+++ ub/hm_src/hm_missing.c	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/hm_src/hm_missing.c new/hm_src/hm_missing.c
+--- old/hm_src/hm_missing.c	1970-01-01 08:00:00.000000000 +0800
++++ new/hm_src/hm_missing.c	2026-12-09 15:45:08.196300600 +0800
 @@ -0,0 +1,22 @@
 +/*
 + * Copyright (c) 2021-2022 Huawei Device Co., Ltd.
@@ -1150,9 +1150,9 @@ diff -Naur ob/hm_src/hm_missing.c ub/hm_src/hm_missing.c
 +    return __progname;
 +}
 \ No newline at end of file
-diff -Naur ob/hm_src/hm_missing.h ub/hm_src/hm_missing.h
---- ob/hm_src/hm_missing.h	1970-01-01 08:00:00.000000000 +0800
-+++ ub/hm_src/hm_missing.h	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/hm_src/hm_missing.h new/hm_src/hm_missing.h
+--- old/hm_src/hm_missing.h	1970-01-01 08:00:00.000000000 +0800
++++ new/hm_src/hm_missing.h	2026-12-09 15:45:08.205009000 +0800
 @@ -0,0 +1,25 @@
 +/*
 + * Copyright (c) 2021-2022 Huawei Device Co., Ltd.
@@ -1179,9 +1179,9 @@ diff -Naur ob/hm_src/hm_missing.h ub/hm_src/hm_missing.h
 +#define program_invocation_short_name ohos_program_invocation_short_name()
 +
 +#endif
-diff -Naur ob/include/config.h ub/include/config.h
---- ob/include/config.h	2026-11-20 09:00:01.850109075 +0800
-+++ ub/include/config.h	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/include/config.h new/include/config.h
+--- old/include/config.h	2026-12-09 15:44:37.907911800 +0800
++++ new/include/config.h	2026-12-09 15:45:08.216660400 +0800
 @@ -35,11 +35,11 @@
  
  #define HTTP_DOC_LINK "https://wayland.freedesktop.org/libinput/doc/1.25.0"
@@ -1197,9 +1197,9 @@ diff -Naur ob/include/config.h ub/include/config.h
  
  #define LIBINPUT_TOOL_PATH "/data/libinput"
  
-diff -Naur ob/include/linux/freebsd/input-event-codes.h ub/include/linux/freebsd/input-event-codes.h
---- ob/include/linux/freebsd/input-event-codes.h	2026-11-20 09:00:01.850109075 +0800
-+++ ub/include/linux/freebsd/input-event-codes.h	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/include/linux/freebsd/input-event-codes.h new/include/linux/freebsd/input-event-codes.h
+--- old/include/linux/freebsd/input-event-codes.h	2026-12-09 15:44:37.899294600 +0800
++++ new/include/linux/freebsd/input-event-codes.h	2026-12-09 15:45:08.232372900 +0800
 @@ -335,7 +335,8 @@
  #define KEY_WIMAX		KEY_WWAN
  #define KEY_RFKILL		247	/* Key that controls all radios */
@@ -1261,9 +1261,9 @@ diff -Naur ob/include/linux/freebsd/input-event-codes.h ub/include/linux/freebsd
  #define SW_CNT			(SW_MAX+1)
  
  /*
-diff -Naur ob/include/linux/linux/input-event-codes.h ub/include/linux/linux/input-event-codes.h
---- ob/include/linux/linux/input-event-codes.h	2026-11-20 09:00:01.850109075 +0800
-+++ ub/include/linux/linux/input-event-codes.h	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/include/linux/linux/input-event-codes.h new/include/linux/linux/input-event-codes.h
+--- old/include/linux/linux/input-event-codes.h	2026-12-09 15:44:37.905900600 +0800
++++ new/include/linux/linux/input-event-codes.h	2026-12-09 15:45:08.245306200 +0800
 @@ -335,7 +335,8 @@
  #define KEY_WIMAX		KEY_WWAN
  #define KEY_RFKILL		247	/* Key that controls all radios */
@@ -1325,9 +1325,9 @@ diff -Naur ob/include/linux/linux/input-event-codes.h ub/include/linux/linux/inp
  #define SW_CNT			(SW_MAX+1)
  
  /*
-diff -Naur ob/src/evdev-fallback.c ub/src/evdev-fallback.c
---- ob/src/evdev-fallback.c	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-fallback.c	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/src/evdev-fallback.c new/src/evdev-fallback.c
+--- old/src/evdev-fallback.c	2026-12-09 15:44:38.035575900 +0800
++++ new/src/evdev-fallback.c	2026-12-09 15:45:08.261600100 +0800
 @@ -43,8 +43,12 @@
  	down_count = evdev_update_key_down_count(device, key, state);
  
@@ -1719,9 +1719,9 @@ diff -Naur ob/src/evdev-fallback.c ub/src/evdev-fallback.c
 +
 +	return hw_is_key_down(dispatch, btnToolType);
 +}
-diff -Naur ob/src/evdev-fallback.h ub/src/evdev-fallback.h
---- ob/src/evdev-fallback.h	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-fallback.h	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/src/evdev-fallback.h new/src/evdev-fallback.h
+--- old/src/evdev-fallback.h	2026-12-09 15:44:38.035575900 +0800
++++ new/src/evdev-fallback.h	2026-12-09 15:45:08.277957300 +0800
 @@ -75,11 +75,16 @@
  
  struct mt_slot {
@@ -1804,9 +1804,9 @@ diff -Naur ob/src/evdev-fallback.h ub/src/evdev-fallback.h
  	return KEY_TYPE_NONE;
  }
  
-diff -Naur ob/src/evdev-joystick.c ub/src/evdev-joystick.c
---- ob/src/evdev-joystick.c	1970-01-01 08:00:00.000000000 +0800
-+++ ub/src/evdev-joystick.c	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/src/evdev-joystick.c new/src/evdev-joystick.c
+--- old/src/evdev-joystick.c	1970-01-01 08:00:00.000000000 +0800
++++ new/src/evdev-joystick.c	2026-12-09 15:45:08.294131400 +0800
 @@ -0,0 +1,589 @@
 +/*
 + * Copyright (c) 2021-2022 Huawei Device Co., Ltd.
@@ -2397,9 +2397,9 @@ diff -Naur ob/src/evdev-joystick.c ub/src/evdev-joystick.c
 +    return &joystick->base;
 +}
 +
-diff -Naur ob/src/evdev-joystick.h ub/src/evdev-joystick.h
---- ob/src/evdev-joystick.h	1970-01-01 08:00:00.000000000 +0800
-+++ ub/src/evdev-joystick.h	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/src/evdev-joystick.h new/src/evdev-joystick.h
+--- old/src/evdev-joystick.h	1970-01-01 08:00:00.000000000 +0800
++++ new/src/evdev-joystick.h	2026-12-09 15:45:08.307966500 +0800
 @@ -0,0 +1,71 @@
 +/*
 + * Copyright (c) 2021-2022 Huawei Device Co., Ltd.
@@ -2472,9 +2472,9 @@ diff -Naur ob/src/evdev-joystick.h ub/src/evdev-joystick.h
 +struct evdev_dispatch* evdev_joystick_create(struct evdev_device* device);
 +
 +#endif
-diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
---- ob/src/evdev-mt-touchpad-buttons.c	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-mt-touchpad-buttons.c	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/src/evdev-mt-touchpad-buttons.c new/src/evdev-mt-touchpad-buttons.c
+--- old/src/evdev-mt-touchpad-buttons.c	2026-12-09 15:44:38.035575900 +0800
++++ new/src/evdev-mt-touchpad-buttons.c	2026-12-09 15:48:47.273126000 +0800
 @@ -25,6 +25,7 @@
  
  #include <limits.h>
@@ -2719,7 +2719,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  tp_clickfinger_within_distance(struct tp_dispatch *tp,
  			       struct tp_touch *t1,
  			       struct tp_touch *t2)
-@@ -1110,6 +1282,110 @@
+@@ -1110,6 +1282,138 @@
  	return within_distance;
  }
  
@@ -2773,6 +2773,28 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
 +	return true;
 +}
 +
++static inline double
++tp_clickfinger_moved_path_threshold(struct tp_dispatch *tp)
++{
++	/* Get clickfinger moved-path threshold from quirks if available
++	 * (default: 20mm) */
++	double threshold = 20.0;
++	if (tp->device != NULL) {
++		struct libinput *libinput_ctx = evdev_libinput_context(tp->device);
++		if (libinput_ctx != NULL && libinput_ctx->quirks != NULL && tp->device->udev_device != NULL) {
++			struct quirks *q = quirks_fetch_for_device(libinput_ctx->quirks, tp->device->udev_device);
++			if (q != NULL) {
++				double quirk_value;
++				if (quirks_get_double(q, QUIRK_ATTR_TOUCHPAD_CLICKFINGER_MOVED_PATH_THRESHOLD, &quirk_value)) {
++					evdev_log_libinput_debug(tp->device, "quirk: TOUCHPAD_CLICKFINGER_MOVED_PATH_THRESHOLD = %.2f\n", quirk_value);
++					threshold = quirk_value;
++				}
++				quirks_unref(q);
++			}
++		}
++	}
++	return threshold;
++}
 +static uint32_t
 +tp_clickfinger_set_button_value(struct tp_dispatch *tp)
 +{
@@ -2807,7 +2829,13 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
 +	else
 +		nfingers = 1;
 +
-+	if (nfingers == 2 && tp_clickfinger_within_time(tp, first, second)) {
++	/* The first finger is the one that landed earlier. If its
++	 * accumulated path length is more than 2cm, the second finger is
++	 * treated as a two-finger click regardless of the landding interval.
++	 * Otherwise the 50ms interval is still required. */
++	struct tp_touch *first_finger = first->initial_time <= second->initial_time ? first : second;
++	if (nfingers == 2 && (tp_clickfinger_within_time(tp, first, second) ||
++		first_finger->moved_path_mm > tp_clickfinger_moved_path_threshold(tp))) {
 +		nfingers = 2;
 +	} else {
 +		nfingers = 1;
@@ -2830,7 +2858,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  static uint32_t
  tp_clickfinger_set_button(struct tp_dispatch *tp)
  {
-@@ -1161,6 +1437,18 @@
+@@ -1161,6 +1465,18 @@
  	return button;
  }
  
@@ -2849,7 +2877,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  static int
  tp_notify_clickpadbutton(struct tp_dispatch *tp,
  			 uint64_t time,
-@@ -1197,6 +1485,14 @@
+@@ -1197,6 +1513,14 @@
  	 * don't end up sending a button event. */
  	tp_edge_scroll_stop_events(tp, time);
  
@@ -2864,7 +2892,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  	/*
  	 * If the user has requested clickfinger replace the button chosen
  	 * by the softbutton code with one based on the number of fingers.
-@@ -1210,10 +1506,17 @@
+@@ -1210,10 +1534,17 @@
  			return 0;
  	}
  
@@ -2883,7 +2911,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  static int
  tp_post_clickpadbutton_buttons(struct tp_dispatch *tp, uint64_t time)
  {
-@@ -1288,7 +1591,7 @@
+@@ -1288,7 +1619,7 @@
  		} else if (area & RIGHT) {
  			button = BTN_RIGHT;
  		} else if (area & LEFT) {
@@ -2892,7 +2920,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  		} else { /* main or no area (for clickfinger) is always BTN_LEFT */
  			button = BTN_LEFT;
  			want_left_handed = false;
-@@ -1299,10 +1602,27 @@
+@@ -1299,10 +1630,27 @@
  
  		if (want_left_handed)
  			button = evdev_to_left_handed(tp->device, button);
@@ -2921,7 +2949,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  	} else {
  		button = tp->buttons.active;
  		is_top = tp->buttons.active_is_topbutton;
-@@ -1310,7 +1630,6 @@
+@@ -1310,7 +1658,6 @@
  		tp->buttons.active_is_topbutton = 0;
  		state = LIBINPUT_BUTTON_STATE_RELEASED;
  	}
@@ -2929,7 +2957,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  	tp->buttons.click_pending = false;
  
  	if (button)
-@@ -1335,7 +1654,7 @@
+@@ -1335,7 +1682,7 @@
  tp_button_touch_active(const struct tp_dispatch *tp,
  		       const struct tp_touch *t)
  {
@@ -2938,7 +2966,7 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
  }
  
  bool
-@@ -1345,3 +1664,35 @@
+@@ -1345,3 +1692,35 @@
  	return is_inside_top_button_area(tp, t) ||
  	       is_inside_bottom_button_area(tp, t);
  }
@@ -2974,9 +3002,9 @@ diff -Naur ob/src/evdev-mt-touchpad-buttons.c ub/src/evdev-mt-touchpad-buttons.c
 +        tp_init_softbuttons(tp, device);
 +    }
 +}
-diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures.c
---- ob/src/evdev-mt-touchpad-gestures.c	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-mt-touchpad-gestures.c	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/src/evdev-mt-touchpad-gestures.c new/src/evdev-mt-touchpad-gestures.c
+--- old/src/evdev-mt-touchpad-gestures.c	2026-12-09 15:44:38.035575900 +0800
++++ new/src/evdev-mt-touchpad-gestures.c	2026-12-09 15:45:08.344252800 +0800
 @@ -25,6 +25,7 @@
  
  #include <math.h>
@@ -3111,12 +3139,13 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  		break;
  	case GESTURE_STATE_SCROLL:
  		tp_gesture_init_scroll(tp);
+-		break;
+-	case GESTURE_STATE_PINCH:
 +		gesture_notify_axis_finger(&tp->device->base, time,
 +					LIBINPUT_EVENT_POINTER_SCROLL_FINGER_BEGIN,
 +					0, &zero);
 +		evdev_log_libinput_info(tp->device, "Two-finger sliding begins");
- 		break;
--	case GESTURE_STATE_PINCH:
++		break;
 +	case GESTURE_STATE_PINCH: {
 +		double angle = tp->gesture.is_rotate ? tp->gesture.angle_delta : 0.0;
 +		struct device_coords coords[2] = {{0, 0}, {0, 0}};
@@ -4545,7 +4574,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  	}
  }
  
-@@ -1227,13 +2382,19 @@
+@@ -1227,21 +2382,37 @@
  	else if (angle_delta < -180.0)
  		angle_delta += 360.0;
  
@@ -4567,7 +4596,6 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  		return;
  
  	unaccel = tp_filter_motion_unaccelerated(tp, &fdelta, time);
-@@ -1240,8 +2401,18 @@
  	tp_gesture_start(tp, time);
 +	struct device_coords coords[2] = {{0, 0}, {0, 0}};
 +
@@ -4587,7 +4615,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  
  	tp->gesture.prev_scale = scale;
  }
-@@ -1269,14 +2433,14 @@
+@@ -1269,14 +2440,14 @@
  		tp_gesture_handle_state_scroll(tp, time);
  
  	if (tp->gesture.state == GESTURE_STATE_SWIPE)
@@ -4604,7 +4632,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  {
  	struct tp_touch *thumb;
  	struct phys_coords thumb_moved;
-@@ -1286,7 +2450,7 @@
+@@ -1286,7 +2457,7 @@
  	if (!thumb)
  		return false;
  
@@ -4613,7 +4641,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  		return false;
  
  	thumb_moved = tp_gesture_mm_moved(tp, thumb);
-@@ -1305,9 +2469,13 @@
+@@ -1305,9 +2476,13 @@
  	 * physical button is down, don't allow gestures unless the button
  	 * is held down by a *thumb*, specifically.
  	 */
@@ -4629,7 +4657,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  		if (tp->gesture.state != GESTURE_STATE_POINTER_MOTION) {
  			tp_gesture_cancel(tp, time);
  			tp_gesture_handle_event(tp,
-@@ -1326,9 +2494,13 @@
+@@ -1326,9 +2501,13 @@
  	 * so we may suppress it too early. Give it some time to move.
  	 */
  	if (time < (tp->gesture.initial_time + DEFAULT_GESTURE_PINCH_TIMEOUT) &&
@@ -4644,7 +4672,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  	if (tp->gesture.finger_count <= 4)
  		tp_gesture_post_gesture(tp, time, ignore_motion);
  }
-@@ -1345,10 +2517,51 @@
+@@ -1345,10 +2524,51 @@
  }
  
  static void
@@ -4697,14 +4725,13 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  	if (!tp->gesture.started) {
  		tp_gesture_handle_event(tp, GESTURE_EVENT_RESET, time);
  		return;
-@@ -1368,14 +2568,30 @@
+@@ -1368,14 +2588,30 @@
  		break;
  	case GESTURE_STATE_SCROLL:
  		tp_gesture_stop_twofinger_scroll(tp, time);
 +		tp_init_scroll_lock(tp);
  		break;
 -	case GESTURE_STATE_PINCH:
--		gesture_notify_pinch_end(&tp->device->base, time,
 +	case GESTURE_STATE_PINCH: {
 +		struct device_coords coords[2] = {{0, 0}, {0, 0}};
 +
@@ -4715,7 +4742,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
 +			coords[1] = tp->gesture.touches[1]->point;
 +		}
 +
-+		gesture_notify_pinch_end(&tp->device->base, time,
+ 		gesture_notify_pinch_end(&tp->device->base, time,
  					 tp->gesture.finger_count,
  					 tp->gesture.prev_scale,
 -					 cancelled);
@@ -4731,7 +4758,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  		gesture_notify_swipe_end(&tp->device->base,
  					 time,
  					 tp->gesture.finger_count,
-@@ -1425,19 +2645,78 @@
+@@ -1425,19 +2661,78 @@
  tp_gesture_handle_state(struct tp_dispatch *tp, uint64_t time)
  {
  	unsigned int active_touches = 0;
@@ -4776,7 +4803,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
 +	valid_active_touches = active_touches - edge_touches;
 +	tp->gesture.max_moved_distance = max_moved_distance;
 +	if (active_touches > 2 && active_touches != valid_active_touches &&
-+		(valid_active_touches == 2 || valid_active_touches == 3)) {
++		(valid_active_touches == 2 || valid_active_touches == 3 || valid_active_touches == 4)) {
 +		active_touches = valid_active_touches;
 +		if (!tp->gesture.started && tp->gesture.state == GESTURE_STATE_UNKNOWN && !tp->gesture.reset) {
 +			tp_gesture_handle_event(tp,
@@ -4812,7 +4839,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  		/* Immediately switch to new mode to avoid initial latency */
  		} else if (!tp->gesture.started) {
  			tp->gesture.finger_count = active_touches;
-@@ -1446,16 +2725,36 @@
+@@ -1446,16 +2741,36 @@
  			 * NONE to re-evaluate leftmost and rightmost touches
  			 */
  			if (tp->gesture.state == GESTURE_STATE_UNKNOWN ||
@@ -4851,7 +4878,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  		}
  	} else {
  		 tp->gesture.finger_count_pending = 0;
-@@ -1504,6 +2803,137 @@
+@@ -1504,6 +2819,137 @@
  	       LIBINPUT_CONFIG_HOLD_DISABLED;
  }
  
@@ -4989,7 +5016,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  void
  tp_init_gesture(struct tp_dispatch *tp)
  {
-@@ -1518,7 +2948,7 @@
+@@ -1518,7 +2964,7 @@
  	 * decides whether we detect pinch. semi-mt devices are too
  	 * unreliable to do pinch gestures. */
  	tp->gesture.enabled = tp_gesture_are_gestures_enabled(tp);
@@ -4998,7 +5025,7 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  	tp->gesture.state = GESTURE_STATE_NONE;
  	tp->gesture.hold_enabled = tp_gesture_are_gestures_enabled(tp);
  
-@@ -1539,6 +2969,11 @@
+@@ -1539,6 +2985,11 @@
  			    tp_libinput_context(tp),
  			    timer_name,
  			    tp_gesture_hold_timeout, tp);
@@ -5010,9 +5037,9 @@ diff -Naur ob/src/evdev-mt-touchpad-gestures.c ub/src/evdev-mt-touchpad-gestures
  }
  
  void
-diff -Naur ob/src/evdev-mt-touchpad-tap.c ub/src/evdev-mt-touchpad-tap.c
---- ob/src/evdev-mt-touchpad-tap.c	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-mt-touchpad-tap.c	2026-11-20 08:59:28.527014063 +0800
+diff -Naur old/src/evdev-mt-touchpad-tap.c new/src/evdev-mt-touchpad-tap.c
+--- old/src/evdev-mt-touchpad-tap.c	2026-12-09 15:44:38.035575900 +0800
++++ new/src/evdev-mt-touchpad-tap.c	2026-12-09 15:45:08.359996000 +0800
 @@ -30,6 +30,7 @@
  #include "evdev-mt-touchpad.h"
  
@@ -5494,9 +5521,9 @@ diff -Naur ob/src/evdev-mt-touchpad-tap.c ub/src/evdev-mt-touchpad-tap.c
 +	}
 +}
 \ No newline at end of file
-diff -Naur ob/src/evdev-mt-touchpad-thumb.c ub/src/evdev-mt-touchpad-thumb.c
---- ob/src/evdev-mt-touchpad-thumb.c	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-mt-touchpad-thumb.c	2026-11-20 08:58:52.506926502 +0800
+diff -Naur old/src/evdev-mt-touchpad-thumb.c new/src/evdev-mt-touchpad-thumb.c
+--- old/src/evdev-mt-touchpad-thumb.c	2026-12-09 15:44:38.043516400 +0800
++++ new/src/evdev-mt-touchpad-thumb.c	2026-12-09 15:45:08.375341800 +0800
 @@ -114,7 +114,7 @@
  static bool
  tp_thumb_needs_jail(const struct tp_dispatch *tp, const struct tp_touch *t)
@@ -5537,19 +5564,21 @@ diff -Naur ob/src/evdev-mt-touchpad-thumb.c ub/src/evdev-mt-touchpad-thumb.c
  	edges = evdev_device_mm_to_units(device, &mm);
  	tp->thumb.lower_thumb_line = edges.y;
  
-diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
---- ob/src/evdev-mt-touchpad.c	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-mt-touchpad.c	2026-11-20 08:58:52.510924158 +0800
-@@ -38,7 +38,7 @@
+diff -Naur old/src/evdev-mt-touchpad.c new/src/evdev-mt-touchpad.c
+--- old/src/evdev-mt-touchpad.c	2026-12-09 15:44:38.045032400 +0800
++++ new/src/evdev-mt-touchpad.c	2026-12-09 15:50:01.485573400 +0800
+@@ -38,8 +38,9 @@
  
  #define DEFAULT_TRACKPOINT_ACTIVITY_TIMEOUT ms2us(300)
  #define DEFAULT_TRACKPOINT_EVENT_TIMEOUT ms2us(40)
 -#define DEFAULT_KEYBOARD_ACTIVITY_TIMEOUT_1 ms2us(200)
 +#define DEFAULT_KEYBOARD_ACTIVITY_TIMEOUT_1 ms2us(400)
  #define DEFAULT_KEYBOARD_ACTIVITY_TIMEOUT_2 ms2us(500)
++#define DEFAULT_DWT_MAX_ACTIVE_TIME ms2us(10000)
  #define FAKE_FINGER_OVERFLOW bit(7)
  #define THUMB_IGNORE_SPEED_THRESHOLD 20 /* mm/s */
-@@ -330,6 +330,35 @@
+ 
+@@ -330,6 +331,35 @@
  }
  
  static inline void
@@ -5585,7 +5614,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  tp_new_touch(struct tp_dispatch *tp, struct tp_touch *t, uint64_t time)
  {
  	if (t->state == TOUCH_BEGIN ||
-@@ -346,6 +375,8 @@
+@@ -346,6 +376,8 @@
  		tp->nfingers_down++;
  		t->state = TOUCH_UPDATE;
  		t->has_ended = false;
@@ -5594,7 +5623,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		return;
  	}
  
-@@ -359,10 +390,14 @@
+@@ -359,10 +391,14 @@
  	t->palm.state = PALM_NONE;
  	t->state = TOUCH_HOVERING;
  	t->pinned.is_pinned = false;
@@ -5609,15 +5638,16 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  }
  
  static inline void
-@@ -371,6 +406,7 @@
+@@ -371,6 +407,8 @@
  	t->dirty = true;
  	t->state = TOUCH_BEGIN;
  	t->initial_time = time;
 +	t->first = t->point;
++	t->moved_path_mm = 0;
  	t->was_down = true;
  	tp->nfingers_down++;
  	t->palm.time = time;
-@@ -448,12 +484,22 @@
+@@ -448,12 +486,22 @@
  		return;
  	}
  
@@ -5640,7 +5670,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  	tp->queued |= TOUCHPAD_EVENT_MOTION;
  }
  
-@@ -515,6 +561,101 @@
+@@ -515,6 +563,101 @@
  	return absinfo->maximum - (value - absinfo->minimum);
  }
  
@@ -5742,7 +5772,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  static void
  tp_process_absolute(struct tp_dispatch *tp,
  		    const struct input_event *e,
-@@ -524,6 +665,7 @@
+@@ -524,6 +667,7 @@
  
  	switch(e->code) {
  	case ABS_MT_POSITION_X:
@@ -5750,7 +5780,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		evdev_device_check_abs_axis_range(tp->device,
  						  e->code,
  						  e->value);
-@@ -532,6 +674,7 @@
+@@ -532,6 +676,7 @@
  		tp->queued |= TOUCHPAD_EVENT_MOTION;
  		break;
  	case ABS_MT_POSITION_Y:
@@ -5758,7 +5788,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		evdev_device_check_abs_axis_range(tp->device,
  						  e->code,
  						  e->value);
-@@ -540,14 +683,22 @@
+@@ -540,14 +685,22 @@
  		tp->queued |= TOUCHPAD_EVENT_MOTION;
  		break;
  	case ABS_MT_SLOT:
@@ -5781,7 +5811,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  			tp->nactive_slots -= 1;
  			tp_end_sequence(tp, t, time);
  		}
-@@ -556,9 +707,11 @@
+@@ -556,9 +709,11 @@
  		t->pressure = e->value;
  		t->dirty = true;
  		tp->queued |= TOUCHPAD_EVENT_OTHERAXIS;
@@ -5793,7 +5823,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		t->dirty = true;
  		tp->queued |= TOUCHPAD_EVENT_OTHERAXIS;
  		break;
-@@ -572,6 +725,26 @@
+@@ -572,6 +727,26 @@
  		t->dirty = true;
  		tp->queued |= TOUCHPAD_EVENT_OTHERAXIS;
  		break;
@@ -5820,7 +5850,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  	}
  }
  
-@@ -776,6 +949,7 @@
+@@ -776,6 +951,7 @@
  		case BTN_TOOL_QUADTAP:
  		case BTN_TOOL_QUINTTAP:
  			tp_fake_finger_set(tp, e->code, !!e->value);
@@ -5828,7 +5858,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  			break;
  		case BTN_0:
  		case BTN_1:
-@@ -783,6 +957,20 @@
+@@ -783,6 +959,20 @@
  			tp_process_trackpoint_button(tp, e, time);
  			break;
  	}
@@ -5849,7 +5879,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  }
  
  static void
-@@ -811,8 +999,27 @@
+@@ -811,8 +1001,27 @@
  
  	mm = evdev_device_unit_delta_to_mm(tp->device, &delta);
  
@@ -5879,7 +5909,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		t->pinned.is_pinned = false;
  		return;
  	}
-@@ -827,6 +1034,10 @@
+@@ -827,6 +1036,10 @@
  		t->pinned.is_pinned = true;
  		t->pinned.center = t->point;
  	}
@@ -5890,7 +5920,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  }
  
  bool
-@@ -841,16 +1052,102 @@
+@@ -841,16 +1054,102 @@
  }
  
  bool
@@ -5996,7 +6026,45 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  static inline bool
  tp_palm_was_in_side_edge(const struct tp_dispatch *tp, const struct tp_touch *t)
  {
-@@ -1862,7 +2159,8 @@
+@@ -891,9 +1190,14 @@
+ 	if (tp->dwt.dwt_enabled &&
+ 	    tp->dwt.keyboard_active &&
+ 	    t->state == TOUCH_BEGIN) {
+-		t->palm.state = PALM_TYPING;
+-		t->palm.first = t->point;
+-		return true;
++		/* When the key is stuck, stop suppressing the touch to ensure the touchpad remains usable. */
++		if (tp->dwt.keyboard_first_press_time > 0 &&
++			tp->dwt.keyboard_first_press_time <= time &&
++			time - tp->dwt.keyboard_first_press_time < tp->dwt.max_active_time) {
++			t->palm.state = PALM_TYPING;
++			t->palm.first = t->point;
++			return true;
++		}
+ 	}
+ 
+ 	if (!tp->dwt.keyboard_active &&
+@@ -1710,6 +2014,8 @@
+ 	bool want_motion_reset;
+ 	bool have_new_touch = false;
+ 	unsigned int speed_exceeded_count = 0;
++	struct device_coords delta;
++	struct phys_coords mm;
+ 
+ 	tp_position_fake_touches(tp);
+ 
+@@ -1759,6 +2065,10 @@
+ 		tp_motion_hysteresis(tp, t);
+ 		tp_motion_history_push(t, time);
+ 
++		delta = tp_get_delta(t);
++		mm = evdev_device_unit_delta_to_mm(tp->device, &delta);
++		t->moved_path_mm += hypot(mm.x, mm.y);
++
+ 		/* Touch speed handling: if we'are above the threshold,
+ 		 * count each event that we're over the threshold up to 10
+ 		 * events. Count down when we are below the speed.
+@@ -1862,7 +2172,8 @@
  	ignore_motion |= tp_tap_handle_state(tp, time);
  	ignore_motion |= tp_post_button_events(tp, time);
  
@@ -6006,7 +6074,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		tp_edge_scroll_stop_events(tp, time);
  		tp_gesture_cancel(tp, time);
  		return;
-@@ -1908,6 +2206,7 @@
+@@ -1908,6 +2219,7 @@
  	tp_post_events(tp, time);
  	tp_post_process_state(tp, time);
  
@@ -6014,7 +6082,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  	tp_clickpad_middlebutton_apply_config(tp->device);
  	tp_apply_rotation(tp->device);
  }
-@@ -1958,6 +2257,8 @@
+@@ -1958,6 +2270,8 @@
  		tp_process_msc(tp, e, time);
  		break;
  	case EV_SYN:
@@ -6023,7 +6091,35 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		tp_handle_state(tp, time);
  #if 0
  		tp_debug_touch_state(tp, device);
-@@ -2289,6 +2590,45 @@
+@@ -2004,6 +2318,7 @@
+ 		evdev_paired_keyboard_destroy(kbd);
+ 	}
+ 	tp->dwt.keyboard_active = false;
++	tp->dwt.keyboard_first_press_time = 0;
+ 
+ 	tp_remove_tap(tp);
+ 	tp_remove_buttons(tp);
+@@ -2236,6 +2551,11 @@
+ 		libinput_timer_set(&tp->dwt.keyboard_timer,
+ 				   now + DEFAULT_KEYBOARD_ACTIVITY_TIMEOUT_2);
+ 		tp->dwt.keyboard_last_press_time = now;
++		if (tp->dwt.keyboard_first_press_time > 0 &&
++			now >= tp->dwt.keyboard_first_press_time &&
++			now - tp->dwt.keyboard_first_press_time >= tp->dwt.max_active_time) {
++			tp_tap_resume(tp, now); /* Restore light touch click when key is stuck. */
++		}
+ 		evdev_log_debug(tp->device, "palm: keyboard timeout refresh\n");
+ 		return;
+ 	}
+@@ -2243,6 +2563,7 @@
+ 	tp_tap_resume(tp, now);
+ 
+ 	tp->dwt.keyboard_active = false;
++	tp->dwt.keyboard_first_press_time = 0;
+ 
+ 	evdev_log_debug(tp->device, "palm: keyboard timeout\n");
+ }
+@@ -2289,6 +2610,45 @@
  	}
  }
  
@@ -6069,7 +6165,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  static void
  tp_keyboard_event(uint64_t time, struct libinput_event *event, void *data)
  {
-@@ -2318,6 +2658,10 @@
+@@ -2318,6 +2678,10 @@
  	if (tp_key_ignore_for_dwt(key))
  		return;
  
@@ -6080,10 +6176,12 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  	/* modifier keys don't trigger disable-while-typing so things like
  	 * ctrl+zoom or ctrl+click are possible */
  	is_modifier = tp_key_is_modifier(key);
-@@ -2343,7 +2687,14 @@
+@@ -2343,7 +2707,16 @@
  		timeout = DEFAULT_KEYBOARD_ACTIVITY_TIMEOUT_2;
  	}
  
++	tp->dwt.keyboard_first_press_time = time;
++
 +	if (tp_touch_may_palm_touch(tp, time)) {
 +		timeout = timeout * 2;
 +	}
@@ -6095,7 +6193,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  	long_set_bit(tp->dwt.key_mask, key);
  	libinput_timer_set(&tp->dwt.keyboard_timer,
  			   time + timeout);
-@@ -2447,12 +2798,12 @@
+@@ -2447,12 +2820,12 @@
  
  	switch (libinput_event_switch_get_switch_state(swev)) {
  	case LIBINPUT_SWITCH_STATE_OFF:
@@ -6112,7 +6210,15 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		break;
  	}
  }
-@@ -2860,6 +3211,9 @@
+@@ -2646,6 +3019,7 @@
+ 		if (kbd->device == removed_device) {
+ 			evdev_paired_keyboard_destroy(kbd);
+ 			tp->dwt.keyboard_active = false;
++			tp->dwt.keyboard_first_press_time = 0;
+ 		}
+ 	}
+ 
+@@ -2860,6 +3234,9 @@
  	t->tp = tp;
  	t->has_ended = true;
  	t->index = index;
@@ -6122,7 +6228,29 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  }
  
  static inline void
-@@ -3355,6 +3709,10 @@
+@@ -3311,6 +3688,21 @@
+ tp_init_dwt(struct tp_dispatch *tp,
+ 	    struct evdev_device *device)
+ {
++	struct quirks_context *quirks;
++	struct quirks *q;
++	uint32_t value;
++
++	tp->dwt.max_active_time = DEFAULT_DWT_MAX_ACTIVE_TIME;
++
++	quirks = evdev_libinput_context(device)->quirks;
++	q = quirks_fetch_for_device(quirks, device->udev_device);
++	if (q) {
++		if (quirks_get_uint32(q, QUIRK_ATTR_DWT_MAX_ACTIVE_TIME, &value) && value > 0) {
++			tp->dwt.max_active_time = ms2us((uint64_t)value);
++		}
++		quirks_unref(q);
++	}
++	
+ 	if (device->tags & EVDEV_TAG_EXTERNAL_TOUCHPAD &&
+ 	    !tp_is_tpkb_combo_below(device))
+ 		return;
+@@ -3355,6 +3747,10 @@
  	if (evdev_device_has_model_quirk(device, QUIRK_MODEL_APPLE_TOUCHPAD))
  		return;
  
@@ -6133,7 +6261,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  	evdev_device_get_size(device, &width, &height);
  
  	/* Enable edge palm detection on touchpads >= 70 mm. Anything
-@@ -3362,18 +3720,18 @@
+@@ -3362,18 +3758,18 @@
  	if (width < 70.0)
  		return;
  
@@ -6157,7 +6285,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  		edges = evdev_device_mm_to_units(device, &mm);
  		tp->palm.upper_edge = edges.y;
  	}
-@@ -3488,6 +3846,26 @@
+@@ -3488,6 +3884,26 @@
  }
  
  static void
@@ -6184,7 +6312,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  tp_init_sendevents(struct tp_dispatch *tp,
  		   struct evdev_device *device)
  {
-@@ -3512,6 +3890,19 @@
+@@ -3512,6 +3928,19 @@
  			    tp_keyboard_timeout, tp);
  }
  
@@ -6204,7 +6332,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  static bool
  tp_pass_sanity_check(struct tp_dispatch *tp,
  		     struct evdev_device *device)
-@@ -3775,6 +4166,8 @@
+@@ -3775,6 +4204,8 @@
  	tp_init_scroll(tp, device);
  	tp_init_gesture(tp);
  	tp_init_thumb(tp);
@@ -6213,7 +6341,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  
  	/* Lenovo X1 Gen6 buffers the events in a weird way, making jump
  	 * detection impossible. See
-@@ -3788,6 +4181,10 @@
+@@ -3788,6 +4219,10 @@
  	if (tp->gesture.enabled)
  		device->seat_caps |= EVDEV_DEVICE_GESTURE;
  
@@ -6224,7 +6352,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  	return true;
  }
  
-@@ -3971,6 +4368,14 @@
+@@ -3971,6 +4406,14 @@
  
  	tp = zalloc(sizeof *tp);
  
@@ -6239,7 +6367,7 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
  	if (!tp_init(tp, device)) {
  		tp_interface_destroy(&tp->base);
  		return NULL;
-@@ -3988,3 +4393,27 @@
+@@ -3988,3 +4431,27 @@
  
  	return &tp->base;
  }
@@ -6267,9 +6395,9 @@ diff -Naur ob/src/evdev-mt-touchpad.c ub/src/evdev-mt-touchpad.c
 +
 +	return (tp->tool_touches >> shift) & 0x1;
 +}
-diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
---- ob/src/evdev-mt-touchpad.h	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-mt-touchpad.h	2026-11-20 08:59:33.970114203 +0800
+diff -Naur old/src/evdev-mt-touchpad.h new/src/evdev-mt-touchpad.h
+--- old/src/evdev-mt-touchpad.h	2026-12-09 15:44:38.047042300 +0800
++++ new/src/evdev-mt-touchpad.h	2026-12-09 15:50:19.664963500 +0800
 @@ -132,6 +132,8 @@
  	TAP_STATE_2FGTAP_DRAGGING_2,
  	TAP_STATE_3FGTAP_DRAGGING_2,
@@ -6279,12 +6407,13 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  };
  
  enum tp_tap_touch_state {
-@@ -192,10 +194,15 @@
+@@ -192,10 +194,16 @@
  	int pressure;
  	bool is_tool_palm; /* MT_TOOL_PALM */
  	int major, minor;
 +    struct device_coord_rect tool_rect;
 +	struct device_coords first; /* first coordinates when touch down */
++	double moved_path_mm; /* accumulated absolute path length since down */
  
  	bool was_down; /* if distance == 0, false for pure hovering
  			  touches */
@@ -6295,7 +6424,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  	struct {
  		/* A quirk mostly used on Synaptics touchpads. In a
  		   transition to/from fake touches > num_slots, the current
-@@ -229,6 +236,7 @@
+@@ -229,6 +237,7 @@
  	 */
  	struct {
  		bool is_pinned;
@@ -6303,7 +6432,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  		struct device_coords center;
  	} pinned;
  
-@@ -272,6 +280,8 @@
+@@ -272,6 +281,8 @@
  		double last_speed; /* speed in mm/s at last sample */
  		unsigned int exceeded_count;
  	} speed;
@@ -6312,7 +6441,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  };
  
  enum suspend_trigger {
-@@ -282,6 +292,18 @@
+@@ -282,6 +293,18 @@
  	SUSPEND_TABLET_MODE     = 0x8,
  };
  
@@ -6331,7 +6460,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  struct tp_dispatch {
  	struct evdev_dispatch base;
  	struct evdev_device *device;
-@@ -310,6 +332,17 @@
+@@ -310,6 +333,17 @@
  	 */
  	unsigned int fake_touches;
  
@@ -6349,7 +6478,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  	struct {
  		bool detection_disabled;
  		struct ratelimit warning;
-@@ -363,12 +396,37 @@
+@@ -363,12 +397,37 @@
  		struct device_float_coords center;
  		struct libinput_timer hold_timer;
  		bool hold_enabled;
@@ -6387,7 +6516,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  		bool click_pending;
  		uint32_t state;
  		uint32_t old_state;
-@@ -399,6 +457,7 @@
+@@ -399,6 +458,7 @@
  
  		enum libinput_config_click_method click_method;
  		struct libinput_device_config_click_method config_method;
@@ -6395,7 +6524,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  	} buttons;
  
  	struct {
-@@ -414,6 +473,8 @@
+@@ -414,6 +474,8 @@
  		struct {
  			uint64_t h, v;
  		} duration;
@@ -6404,7 +6533,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  	} scroll;
  
  	enum touchpad_event queued;
-@@ -426,13 +487,15 @@
+@@ -426,13 +488,15 @@
  		enum tp_tap_state state;
  		uint32_t buttons_pressed;
  		uint64_t saved_press_time,
@@ -6421,16 +6550,18 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  
  		unsigned int nfingers_down;	/* number of fingers down for tapping (excl. thumb/palm) */
  	} tap;
-@@ -482,6 +545,8 @@
+@@ -482,6 +546,10 @@
  		bool keyboard_active;
  		struct libinput_timer keyboard_timer;
  		uint64_t keyboard_last_press_time;
++		uint64_t keyboard_first_press_time;
++		uint64_t max_active_time;
 +		uint64_t keyboard_last_backspace_time;
 +		uint64_t keyboard_last_leftctrl_time;
  	} dwt;
  
  	struct {
-@@ -535,6 +600,48 @@
+@@ -535,6 +603,48 @@
  		struct evdev_device *tablet_device;
  		bool tablet_left_handed_state;
  	} left_handed;
@@ -6479,7 +6610,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  };
  
  static inline struct tp_dispatch*
-@@ -617,7 +724,14 @@
+@@ -617,7 +727,14 @@
  
  bool
  tp_touch_active_for_gesture(const struct tp_dispatch *tp,
@@ -6495,7 +6626,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  
  int
  tp_tap_handle_state(struct tp_dispatch *tp, uint64_t time);
-@@ -675,6 +789,12 @@
+@@ -675,6 +792,12 @@
  void
  tp_tap_resume(struct tp_dispatch *tp, uint64_t time);
  
@@ -6508,7 +6639,7 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
  bool
  tp_tap_dragging(const struct tp_dispatch *tp);
  
-@@ -767,4 +887,30 @@
+@@ -767,4 +890,30 @@
  struct tp_touch*
  tp_thumb_get_touch(struct tp_dispatch *tp);
  
@@ -6539,9 +6670,9 @@ diff -Naur ob/src/evdev-mt-touchpad.h ub/src/evdev-mt-touchpad.h
 +tp_edge_aft_for_tow_finger(struct tp_dispatch *tp, uint64_t time);
 +
  #endif
-diff -Naur ob/src/evdev-privacy-switch.c ub/src/evdev-privacy-switch.c
---- ob/src/evdev-privacy-switch.c	1970-01-01 08:00:00.000000000 +0800
-+++ ub/src/evdev-privacy-switch.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/evdev-privacy-switch.c new/src/evdev-privacy-switch.c
+--- old/src/evdev-privacy-switch.c	1970-01-01 08:00:00.000000000 +0800
++++ new/src/evdev-privacy-switch.c	2026-12-09 15:45:08.424297800 +0800
 @@ -0,0 +1,300 @@
 +/*
 + * Copyright (c) 2024 Huawei Device Co., Ltd.
@@ -6843,9 +6974,9 @@ diff -Naur ob/src/evdev-privacy-switch.c ub/src/evdev-privacy-switch.c
 +    return &privacySwitch->base;
 +}
 +
-diff -Naur ob/src/evdev-privacy-switch.h ub/src/evdev-privacy-switch.h
---- ob/src/evdev-privacy-switch.h	1970-01-01 08:00:00.000000000 +0800
-+++ ub/src/evdev-privacy-switch.h	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/evdev-privacy-switch.h new/src/evdev-privacy-switch.h
+--- old/src/evdev-privacy-switch.h	1970-01-01 08:00:00.000000000 +0800
++++ new/src/evdev-privacy-switch.h	2026-12-09 15:45:08.438949600 +0800
 @@ -0,0 +1,29 @@
 +/*
 + * Copyright (c) 2024 Huawei Device Co., Ltd.
@@ -6876,9 +7007,9 @@ diff -Naur ob/src/evdev-privacy-switch.h ub/src/evdev-privacy-switch.h
 +struct evdev_dispatch* evdev_privacy_switch_create(struct evdev_device* device);
 +
 +#endif
-diff -Naur ob/src/evdev-tablet.c ub/src/evdev-tablet.c
---- ob/src/evdev-tablet.c	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-tablet.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/evdev-tablet.c new/src/evdev-tablet.c
+--- old/src/evdev-tablet.c	2026-12-09 15:44:38.035575900 +0800
++++ new/src/evdev-tablet.c	2026-12-09 15:45:08.440478200 +0800
 @@ -220,6 +220,8 @@
  	case ABS_TILT_Y:
  	case ABS_DISTANCE:
@@ -7028,9 +7159,9 @@ diff -Naur ob/src/evdev-tablet.c ub/src/evdev-tablet.c
  
  	if (tablet_reject_device(device))
  		return -1;
-diff -Naur ob/src/evdev-tablet.h ub/src/evdev-tablet.h
---- ob/src/evdev-tablet.h	2026-11-20 09:00:01.862109180 +0800
-+++ ub/src/evdev-tablet.h	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/evdev-tablet.h new/src/evdev-tablet.h
+--- old/src/evdev-tablet.h	2026-12-09 15:44:38.047042300 +0800
++++ new/src/evdev-tablet.h	2026-12-09 15:45:08.466340900 +0800
 @@ -152,6 +152,12 @@
  	case ABS_WHEEL:
  		axis = LIBINPUT_TABLET_TOOL_AXIS_SLIDER;
@@ -7060,9 +7191,9 @@ diff -Naur ob/src/evdev-tablet.h ub/src/evdev-tablet.h
  	default:
  		abort();
  	}
-diff -Naur ob/src/evdev.c ub/src/evdev.c
---- ob/src/evdev.c	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/evdev.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/evdev.c new/src/evdev.c
+--- old/src/evdev.c	2026-12-09 15:44:38.049051000 +0800
++++ new/src/evdev.c	2026-12-09 15:45:08.473108700 +0800
 @@ -52,26 +52,6 @@
  #define DEFAULT_WHEEL_CLICK_ANGLE 15
  #define DEFAULT_BUTTON_SCROLL_TIMEOUT ms2us(200)
@@ -7603,9 +7734,9 @@ diff -Naur ob/src/evdev.c ub/src/evdev.c
 +	}
 +    return 0;
 +}
-diff -Naur ob/src/evdev.h ub/src/evdev.h
---- ob/src/evdev.h	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/evdev.h	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/evdev.h new/src/evdev.h
+--- old/src/evdev.h	2026-12-09 15:44:38.051059300 +0800
++++ new/src/evdev.h	2026-12-09 15:45:08.493196000 +0800
 @@ -61,6 +61,8 @@
  	EVDEV_DEVICE_TABLET_PAD		= bit(4),
  	EVDEV_DEVICE_GESTURE		= bit(5),
@@ -7832,9 +7963,9 @@ diff -Naur ob/src/evdev.h ub/src/evdev.h
 +                                const int32_t height_percent);
 +
  #endif /* EVDEV_H */
-diff -Naur ob/src/libinput-private.h ub/src/libinput-private.h
---- ob/src/libinput-private.h	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/libinput-private.h	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/libinput-private.h new/src/libinput-private.h
+--- old/src/libinput-private.h	2026-12-09 15:44:38.051059300 +0800
++++ new/src/libinput-private.h	2026-12-09 15:45:08.507475700 +0800
 @@ -43,12 +43,26 @@
  #include "libinput-version.h"
  
@@ -8059,7 +8190,7 @@ diff -Naur ob/src/libinput-private.h ub/src/libinput-private.h
  
  void
  gesture_notify_swipe_end(struct libinput_device *device,
-@@ -715,16 +818,27 @@
+@@ -715,14 +827,25 @@
  		     const struct normalized_coords *delta,
  		     const struct normalized_coords *unaccel,
  		     double scale,
@@ -8077,19 +8208,17 @@ diff -Naur ob/src/libinput-private.h ub/src/libinput-private.h
 +			 bool cancelled,
 +			 struct device_coords *coords,
 +			 int coordsLen);
- 
- void
++
++void
 +gesture_notify_axis_finger(struct libinput_device *device,
 +			  uint64_t time,
 +			  enum libinput_event_type type,
 +			  uint32_t axes,
 +			  const struct normalized_coords *delta);
-+
-+void
+ 
+ void
  gesture_notify_hold(struct libinput_device *device,
- 		    uint64_t time,
- 		    int finger_count);
-@@ -799,6 +918,17 @@
+@@ -799,6 +922,17 @@
  		     enum libinput_switch sw,
  		     enum libinput_switch_state state);
  
@@ -8107,16 +8236,16 @@ diff -Naur ob/src/libinput-private.h ub/src/libinput-private.h
  static inline uint64_t
  libinput_now(struct libinput *libinput)
  {
-@@ -977,4 +1107,6 @@
+@@ -977,4 +1111,6 @@
  static inline void libinput_libwacom_unref(struct libinput *li) {}
  #endif
  
 +static const uint64_t FDSAN_NEW_TAG = 0xD002800;
 +
  #endif /* LIBINPUT_PRIVATE_H */
-diff -Naur ob/src/libinput-util.c ub/src/libinput-util.c
---- ob/src/libinput-util.c	1970-01-01 08:00:00.000000000 +0800
-+++ ub/src/libinput-util.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/libinput-util.c new/src/libinput-util.c
+--- old/src/libinput-util.c	1970-01-01 08:00:00.000000000 +0800
++++ new/src/libinput-util.c	2026-12-09 15:45:08.523915100 +0800
 @@ -0,0 +1,102 @@
 +/*
 + * Copyright © 2008-2011 Kristian Høgsberg
@@ -8220,9 +8349,9 @@ diff -Naur ob/src/libinput-util.c ub/src/libinput-util.c
 +    return event->input_event_sec * 1000000 + event->input_event_usec;
 +}
 +#endif
-diff -Naur ob/src/libinput-util.h ub/src/libinput-util.h
---- ob/src/libinput-util.h	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/libinput-util.h	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/libinput-util.h new/src/libinput-util.h
+--- old/src/libinput-util.h	2026-12-09 15:44:38.035575900 +0800
++++ new/src/libinput-util.h	2026-12-09 15:45:08.534477800 +0800
 @@ -27,9 +27,9 @@
  
  #include "config.h"
@@ -8252,9 +8381,9 @@ diff -Naur ob/src/libinput-util.h ub/src/libinput-util.h
  #define trace(...) \
  	do { \
  	printf("%s() - \033[0;31m", __func__); \
-diff -Naur ob/src/libinput.c ub/src/libinput.c
---- ob/src/libinput.c	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/libinput.c	2026-11-20 08:59:44.473265871 +0800
+diff -Naur old/src/libinput.c new/src/libinput.c
+--- old/src/libinput.c	2026-12-09 15:44:38.051059300 +0800
++++ new/src/libinput.c	2026-12-09 15:45:08.554247900 +0800
 @@ -36,9 +36,12 @@
  
  #include "libinput.h"
@@ -8639,18 +8768,18 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  
  	return event->delta_raw.x;
  }
-@@ -604,12 +846,27 @@
+@@ -604,8 +846,23 @@
  	require_event_type(libinput_event_get_context(&event->base),
  			   event->base.type,
  			   0,
 -			   LIBINPUT_EVENT_POINTER_MOTION);
 +			   LIBINPUT_EVENT_POINTER_MOTION,
 +			   LIBINPUT_EVENT_POINTER_MOTION_TOUCHPAD);
++
++	return event->delta_raw.y;
++}
  
- 	return event->delta_raw.y;
- }
- 
- LIBINPUT_EXPORT double
++LIBINPUT_EXPORT double
 +libinput_event_vtrackpad_get_dx_unaccelerated(
 +	struct libinput_event_pointer *event)
 +{
@@ -8661,13 +8790,9 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
 +libinput_event_vtrackpad_get_dy_unaccelerated(
 +	struct libinput_event_pointer *event)
 +{
-+	return event->delta_raw.y;
-+}
-+
-+LIBINPUT_EXPORT double
- libinput_event_pointer_get_absolute_x(struct libinput_event_pointer *event)
- {
- 	struct evdev_device *device = evdev_device(event->base.device);
+ 	return event->delta_raw.y;
+ }
+ 
 @@ -671,7 +928,9 @@
  	require_event_type(libinput_event_get_context(&event->base),
  			   event->base.type,
@@ -8771,7 +8896,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  libinput_event_touch_get_y_transformed(struct libinput_event_touch *event,
  				       uint32_t height)
  {
-@@ -945,7 +1260,109 @@
+@@ -945,7 +1260,22 @@
  }
  
  LIBINPUT_EXPORT double
@@ -8792,15 +8917,13 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
 +LIBINPUT_EXPORT double
 +libinput_event_touch_get_tool_x_transformed(struct libinput_event_touch *event,
 +				       uint32_t width)
-+{
-+	struct evdev_device *device = evdev_device(event->base.device);
-+
-+	require_event_type(libinput_event_get_context(&event->base),
-+			   event->base.type,
-+			   0,
-+			   LIBINPUT_EVENT_TOUCH_DOWN,
-+			   LIBINPUT_EVENT_TOUCH_MOTION);
-+
+ {
+ 	struct evdev_device *device = evdev_device(event->base.device);
+ 
+@@ -955,9 +1285,345 @@
+ 			   LIBINPUT_EVENT_TOUCH_DOWN,
+ 			   LIBINPUT_EVENT_TOUCH_MOTION);
+ 
 +	return evdev_device_transform_x(device, event->tool_rect.x, width);
 +}
 +
@@ -8879,13 +9002,15 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
 +LIBINPUT_EXPORT double
 +libinput_event_touch_get_tool_height_transformed(struct libinput_event_touch *event,
 +				       uint32_t height)
- {
- 	struct evdev_device *device = evdev_device(event->base.device);
- 
-@@ -955,9 +1372,258 @@
- 			   LIBINPUT_EVENT_TOUCH_DOWN,
- 			   LIBINPUT_EVENT_TOUCH_MOTION);
- 
++{
++	struct evdev_device *device = evdev_device(event->base.device);
++
++	require_event_type(libinput_event_get_context(&event->base),
++			   event->base.type,
++			   0,
++			   LIBINPUT_EVENT_TOUCH_DOWN,
++			   LIBINPUT_EVENT_TOUCH_MOTION);
++
 +	return evdev_device_transform_y(device, event->tool_rect.h, height);
 +}
 +
@@ -9758,7 +9883,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  }
  
  void
-@@ -3055,10 +4113,12 @@
+@@ -3055,10 +4117,12 @@
  		     const struct normalized_coords *delta,
  		     const struct normalized_coords *unaccel,
  		     double scale,
@@ -9774,7 +9899,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  }
  
  void
-@@ -3066,12 +4125,15 @@
+@@ -3066,12 +4130,15 @@
  			 uint64_t time,
  			 int finger_count,
  			 double scale,
@@ -9793,7 +9918,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  }
  
  void
-@@ -3082,7 +4144,7 @@
+@@ -3082,7 +4149,7 @@
  	const struct normalized_coords zero = { 0.0, 0.0 };
  
  	gesture_notify(device, time, LIBINPUT_EVENT_GESTURE_HOLD_BEGIN,
@@ -9802,7 +9927,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  }
  
  void
-@@ -3094,7 +4156,7 @@
+@@ -3094,7 +4161,7 @@
  	const struct normalized_coords zero = { 0.0, 0.0 };
  
  	gesture_notify(device, time, LIBINPUT_EVENT_GESTURE_HOLD_END,
@@ -9811,7 +9936,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  }
  
  void
-@@ -3127,6 +4189,63 @@
+@@ -3127,6 +4194,63 @@
  #endif
  }
  
@@ -9875,7 +10000,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  static void
  libinput_post_event(struct libinput *libinput,
  		    struct libinput_event *event)
-@@ -3180,6 +4299,96 @@
+@@ -3180,6 +4304,96 @@
  	libinput->events_in = (libinput->events_in + 1) % libinput->events_len;
  }
  
@@ -9972,7 +10097,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  LIBINPUT_EXPORT struct libinput_event *
  libinput_get_event(struct libinput *libinput)
  {
-@@ -3263,12 +4472,169 @@
+@@ -3263,12 +4477,169 @@
  	return evdev_device_get_sysname((struct evdev_device *) device);
  }
  
@@ -10142,7 +10267,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  LIBINPUT_EXPORT unsigned int
  libinput_device_get_id_product(struct libinput_device *device)
  {
-@@ -3328,6 +4694,12 @@
+@@ -3328,6 +4699,12 @@
  }
  
  LIBINPUT_EXPORT int
@@ -10155,7 +10280,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  libinput_device_get_size(struct libinput_device *device,
  			 double *width,
  			 double *height)
-@@ -3356,6 +4728,15 @@
+@@ -3356,6 +4733,15 @@
  }
  
  LIBINPUT_EXPORT int
@@ -10171,7 +10296,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  libinput_device_switch_has_switch(struct libinput_device *device,
  				  enum libinput_switch sw)
  {
-@@ -3363,6 +4744,13 @@
+@@ -3363,6 +4749,13 @@
  }
  
  LIBINPUT_EXPORT int
@@ -10185,7 +10310,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  libinput_device_tablet_pad_has_key(struct libinput_device *device, uint32_t code)
  {
  	return evdev_device_tablet_pad_has_key((struct evdev_device *)device,
-@@ -3537,7 +4925,8 @@
+@@ -3537,7 +4930,8 @@
  			   LIBINPUT_EVENT_POINTER_SCROLL_WHEEL,
  			   LIBINPUT_EVENT_POINTER_SCROLL_FINGER,
  			   LIBINPUT_EVENT_POINTER_SCROLL_CONTINUOUS,
@@ -10195,7 +10320,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  
  	return &event->base;
  }
-@@ -3558,6 +4947,19 @@
+@@ -3558,6 +4952,19 @@
  }
  
  LIBINPUT_EXPORT struct libinput_event *
@@ -10215,7 +10340,7 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
  libinput_event_gesture_get_base_event(struct libinput_event_gesture *event)
  {
  	require_event_type(libinput_event_get_context(&event->base),
-@@ -4764,3 +6166,331 @@
+@@ -4764,3 +6171,331 @@
  	}
  }
  #endif
@@ -10547,9 +10672,9 @@ diff -Naur ob/src/libinput.c ub/src/libinput.c
 +
 +	tp->tap.drag_count = 0;
 +}
-diff -Naur ob/src/libinput.h ub/src/libinput.h
---- ob/src/libinput.h	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/libinput.h	2026-11-20 08:59:49.761319050 +0800
+diff -Naur old/src/libinput.h new/src/libinput.h
+--- old/src/libinput.h	2026-12-09 15:44:38.053067000 +0800
++++ new/src/libinput.h	2026-12-09 15:45:08.581861400 +0800
 @@ -196,6 +196,23 @@
  	LIBINPUT_DEVICE_CAP_TABLET_PAD = 4,
  	LIBINPUT_DEVICE_CAP_GESTURE = 5,
@@ -11657,9 +11782,9 @@ diff -Naur ob/src/libinput.h ub/src/libinput.h
  #ifdef __cplusplus
  }
  #endif
-diff -Naur ob/src/path-seat.c ub/src/path-seat.c
---- ob/src/path-seat.c	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/path-seat.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/path-seat.c new/src/path-seat.c
+--- old/src/path-seat.c	2026-12-09 15:44:38.053067000 +0800
++++ new/src/path-seat.c	2026-12-09 15:45:08.586425600 +0800
 @@ -137,7 +137,11 @@
  	if (seat_logical_name_override) {
  		seat_logical_name = safe_strdup(seat_logical_name_override);
@@ -11702,9 +11827,9 @@ diff -Naur ob/src/path-seat.c ub/src/path-seat.c
  		return NULL;
  	}
  
-diff -Naur ob/src/quirks.c ub/src/quirks.c
---- ob/src/quirks.c	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/quirks.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/quirks.c new/src/quirks.c
+--- old/src/quirks.c	2026-12-09 15:44:38.057086000 +0800
++++ new/src/quirks.c	2026-12-09 15:52:08.700124800 +0800
 @@ -271,6 +271,7 @@
  	case QUIRK_MODEL_TRACKBALL:			return "ModelTrackball";
  	case QUIRK_MODEL_WACOM_TOUCHPAD:		return "ModelWacomTouchpad";
@@ -11713,11 +11838,12 @@ diff -Naur ob/src/quirks.c ub/src/quirks.c
  
  	case QUIRK_ATTR_SIZE_HINT:			return "AttrSizeHint";
  	case QUIRK_ATTR_TOUCH_SIZE_RANGE:		return "AttrTouchSizeRange";
-@@ -290,6 +291,45 @@
+@@ -290,6 +291,47 @@
  	case QUIRK_ATTR_MSC_TIMESTAMP:			return "AttrMscTimestamp";
  	case QUIRK_ATTR_EVENT_CODE:			return "AttrEventCode";
  	case QUIRK_ATTR_INPUT_PROP:			return "AttrInputProp";
 +	case QUIRK_ATTR_DWT_POINTER_UNLOCK_TIME_THRESHOLD:	return "AttrDwtPointerUnlockTimeThreshold";
++	case QUIRK_ATTR_DWT_MAX_ACTIVE_TIME: return "AttrDwtMaxActiveTime";
 +	case QUIRK_ATTR_TOUCHPAD_AXIS_SPEED_GAIN:	return "AttrTouchpadAxisSpeedGain";
 +	case QUIRK_ATTR_TOUCHPAD_FREQUENCY: return "AttrTouchpadFrequency";
 +	case QUIRK_ATTR_TOUCHPAD_HOLD_AND_MOTION_THRESHOLD: return "AttrTouchpadHoldAndMotionThreshold";
@@ -11738,6 +11864,7 @@ diff -Naur ob/src/quirks.c ub/src/quirks.c
 +	case QUIRK_ATTR_TOUCHPAD_CLICKFINGER_TIMEOUT: return "AttrTouchpadClickfingerTimeout";
 +	case QUIRK_ATTR_TOUCHPAD_CLICKFINGER_X_DISTANCE: return "AttrTouchpadClickfingerXDistance";
 +	case QUIRK_ATTR_TOUCHPAD_CLICKFINGER_Y_DISTANCE: return "AttrTouchpadClickfingerYDistance";
++	case QUIRK_ATTR_TOUCHPAD_CLICKFINGER_MOVED_PATH_THRESHOLD: return "AttrTouchpadClickfingerMovedPathThreshold";
 +	case QUIRK_ATTR_TOUCHPAD_ONE_FINGER_HOLD_AND_MOVE_HOLD_THRESHOLD: return "AttrTouchpadOneFingerHoldAndMoveHoldThreshold";
 +	case QUIRK_ATTR_TOUCHPAD_ONE_FINGER_HOLD_AND_MOVE_MOVE_THRESHOLD: return "AttrTouchpadOneFingerHoldAndMoveMoveThreshold";
 +	case QUIRK_ATTR_TOUCHPAD_ONE_FINGER_HOLD_AND_MOVE_LEFT_EDGE_RATIO: return "AttrTouchpadOneFingerHoldAndMoveLeftEdgeRatio";
@@ -11759,7 +11886,7 @@ diff -Naur ob/src/quirks.c ub/src/quirks.c
  	default:
  		abort();
  	}
-@@ -706,6 +746,7 @@
+@@ -706,6 +748,7 @@
  	unsigned int v;
  	bool b;
  	double d;
@@ -11767,12 +11894,19 @@ diff -Naur ob/src/quirks.c ub/src/quirks.c
  
  	if (streq(key, quirk_get_name(QUIRK_ATTR_SIZE_HINT))) {
  		p->id = QUIRK_ATTR_SIZE_HINT;
-@@ -859,6 +900,279 @@
+@@ -859,6 +902,293 @@
  		p->type = PT_TUPLES;
  
  		rc = true;
 +	} else if (streq(key, quirk_get_name(QUIRK_ATTR_DWT_POINTER_UNLOCK_TIME_THRESHOLD))) {
 +		p->id = QUIRK_ATTR_DWT_POINTER_UNLOCK_TIME_THRESHOLD;
++		if (!safe_atou(value, &v))
++			goto out;
++		p->type = PT_UINT;
++		p->value.u = v;
++		rc = true;
++	} else if (streq(key, quirk_get_name(QUIRK_ATTR_DWT_MAX_ACTIVE_TIME))) {
++		p->id = QUIRK_ATTR_DWT_MAX_ACTIVE_TIME;
 +		if (!safe_atou(value, &v))
 +			goto out;
 +		p->type = PT_UINT;
@@ -11918,6 +12052,13 @@ diff -Naur ob/src/quirks.c ub/src/quirks.c
 +		p->type = PT_DOUBLE;
 +		p->value.d = d;
 +		rc = true;
++	} else if (streq(key, quirk_get_name(QUIRK_ATTR_TOUCHPAD_CLICKFINGER_MOVED_PATH_THRESHOLD))) {
++		p->id = QUIRK_ATTR_TOUCHPAD_CLICKFINGER_MOVED_PATH_THRESHOLD;
++		if (!safe_atod(value, &d))
++			goto out;
++		p->type = PT_DOUBLE;
++		p->value.d = d;
++		rc = true;
 +	} else if (streq(key, quirk_get_name(QUIRK_ATTR_TOUCHPAD_ONE_FINGER_HOLD_AND_MOVE_HOLD_THRESHOLD))) {
 +		p->id = QUIRK_ATTR_TOUCHPAD_ONE_FINGER_HOLD_AND_MOVE_HOLD_THRESHOLD;
 +		if (!safe_atod(value, &d))
@@ -12047,9 +12188,9 @@ diff -Naur ob/src/quirks.c ub/src/quirks.c
  	} else {
  		qlog_error(ctx, "Unknown key %s in %s\n", key, s->name);
  	}
-diff -Naur ob/src/quirks.h ub/src/quirks.h
---- ob/src/quirks.h	2026-11-20 09:00:01.866109214 +0800
-+++ ub/src/quirks.h	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/quirks.h new/src/quirks.h
+--- old/src/quirks.h	2026-12-09 15:44:38.059099500 +0800
++++ new/src/quirks.h	2026-12-09 15:51:53.002112400 +0800
 @@ -88,6 +88,7 @@
  	QUIRK_MODEL_WACOM_TOUCHPAD,
  	QUIRK_MODEL_PRESSURE_PAD,
@@ -12058,11 +12199,12 @@ diff -Naur ob/src/quirks.h ub/src/quirks.h
  
  	_QUIRK_LAST_MODEL_QUIRK_, /* Guard: do not modify */
  
-@@ -109,6 +110,45 @@
+@@ -109,6 +110,47 @@
  	QUIRK_ATTR_MSC_TIMESTAMP,
  	QUIRK_ATTR_EVENT_CODE,
  	QUIRK_ATTR_INPUT_PROP,
 +	QUIRK_ATTR_DWT_POINTER_UNLOCK_TIME_THRESHOLD,
++	QUIRK_ATTR_DWT_MAX_ACTIVE_TIME,
 +	QUIRK_ATTR_TOUCHPAD_AXIS_SPEED_GAIN,
 +	QUIRK_ATTR_TOUCHPAD_FREQUENCY,
 +	QUIRK_ATTR_TOUCHPAD_HOLD_AND_MOTION_THRESHOLD,
@@ -12083,6 +12225,7 @@ diff -Naur ob/src/quirks.h ub/src/quirks.h
 +	QUIRK_ATTR_TOUCHPAD_CLICKFINGER_TIMEOUT,
 +	QUIRK_ATTR_TOUCHPAD_CLICKFINGER_X_DISTANCE,
 +	QUIRK_ATTR_TOUCHPAD_CLICKFINGER_Y_DISTANCE,
++	QUIRK_ATTR_TOUCHPAD_CLICKFINGER_MOVED_PATH_THRESHOLD,
 +	QUIRK_ATTR_TOUCHPAD_ONE_FINGER_HOLD_AND_MOVE_HOLD_THRESHOLD,
 +	QUIRK_ATTR_TOUCHPAD_ONE_FINGER_HOLD_AND_MOVE_MOVE_THRESHOLD,
 +	QUIRK_ATTR_TOUCHPAD_ONE_FINGER_HOLD_AND_MOVE_LEFT_EDGE_RATIO,
@@ -12104,9 +12247,9 @@ diff -Naur ob/src/quirks.h ub/src/quirks.h
  
  	_QUIRK_LAST_ATTR_QUIRK_, /* Guard: do not modify */
  };
-diff -Naur ob/src/timer.c ub/src/timer.c
---- ob/src/timer.c	2026-11-20 09:00:01.870109249 +0800
-+++ ub/src/timer.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/timer.c new/src/timer.c
+--- old/src/timer.c	2026-12-09 15:44:38.059099500 +0800
++++ new/src/timer.c	2026-12-09 15:45:08.635144900 +0800
 @@ -195,7 +195,7 @@
  					    TFD_CLOEXEC | TFD_NONBLOCK);
  	if (libinput->timer.fd < 0)
@@ -12134,9 +12277,9 @@ diff -Naur ob/src/timer.c ub/src/timer.c
  }
  
  /**
-diff -Naur ob/src/udev-seat.c ub/src/udev-seat.c
---- ob/src/udev-seat.c	2026-11-20 09:00:01.870109249 +0800
-+++ ub/src/udev-seat.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/udev-seat.c new/src/udev-seat.c
+--- old/src/udev-seat.c	2026-12-09 15:44:38.061107300 +0800
++++ new/src/udev-seat.c	2026-12-09 15:45:08.647297900 +0800
 @@ -190,6 +190,7 @@
  
  		/* Skip unconfigured device. udev will send an event
@@ -12159,9 +12302,9 @@ diff -Naur ob/src/udev-seat.c ub/src/udev-seat.c
  
  		if (device_added(device, input, NULL) < 0) {
  			udev_device_unref(device);
-diff -Naur ob/src/util-strings.h ub/src/util-strings.h
---- ob/src/util-strings.h	2026-11-20 09:00:01.870109249 +0800
-+++ ub/src/util-strings.h	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/util-strings.h new/src/util-strings.h
+--- old/src/util-strings.h	2026-12-09 15:44:38.063116500 +0800
++++ new/src/util-strings.h	2026-12-09 15:45:08.661182300 +0800
 @@ -308,7 +308,7 @@
  	if (!strv)
  		return result;
@@ -12189,9 +12332,9 @@ diff -Naur ob/src/util-strings.h ub/src/util-strings.h
  	const char *src = str;
  	char *dst = sanitized;
  
-diff -Naur ob/src/util-time.h ub/src/util-time.h
---- ob/src/util-time.h	2026-11-20 09:00:01.870109249 +0800
-+++ ub/src/util-time.h	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/src/util-time.h new/src/util-time.h
+--- old/src/util-time.h	2026-12-09 15:44:38.063116500 +0800
++++ new/src/util-time.h	2026-12-09 15:45:08.677160400 +0800
 @@ -109,7 +109,8 @@
  static inline struct human_time
  to_human_time(uint64_t us)
@@ -12220,9 +12363,9 @@ diff -Naur ob/src/util-time.h ub/src/util-time.h
 +return t;
 +	//assert(1);
  }
-diff -Naur ob/tools/libinput-debug-events.c ub/tools/libinput-debug-events.c
---- ob/tools/libinput-debug-events.c	2026-11-20 09:00:01.886109388 +0800
-+++ ub/tools/libinput-debug-events.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/tools/libinput-debug-events.c new/tools/libinput-debug-events.c
+--- old/tools/libinput-debug-events.c	2026-12-09 15:44:38.309020100 +0800
++++ new/tools/libinput-debug-events.c	2026-12-09 15:45:08.693040900 +0800
 @@ -110,6 +110,15 @@
  	case LIBINPUT_EVENT_TOUCH_FRAME:
  		type = "TOUCH_FRAME";
@@ -12322,9 +12465,9 @@ diff -Naur ob/tools/libinput-debug-events.c ub/tools/libinput-debug-events.c
  		}
  
  		libinput_event_destroy(ev);
-diff -Naur ob/tools/libinput-record.c ub/tools/libinput-record.c
---- ob/tools/libinput-record.c	2026-11-20 09:00:01.890109422 +0800
-+++ ub/tools/libinput-record.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/tools/libinput-record.c new/tools/libinput-record.c
+--- old/tools/libinput-record.c	2026-12-09 15:44:38.311028900 +0800
++++ new/tools/libinput-record.c	2026-12-09 15:45:08.700225400 +0800
 @@ -53,6 +53,7 @@
  #include "util-time.h"
  #include "util-input-event.h"
@@ -12366,9 +12509,9 @@ diff -Naur ob/tools/libinput-record.c ub/tools/libinput-record.c
  		libevdev_free(device);
  		available_devices++;
  	}
-diff -Naur ob/udev/libinput-device-group.c ub/udev/libinput-device-group.c
---- ob/udev/libinput-device-group.c	2026-11-20 09:00:01.890109422 +0800
-+++ ub/udev/libinput-device-group.c	2026-11-20 08:58:52.510924158 +0800
+diff -Naur old/udev/libinput-device-group.c new/udev/libinput-device-group.c
+--- old/udev/libinput-device-group.c	2026-12-09 15:44:38.320593200 +0800
++++ new/udev/libinput-device-group.c	2026-12-09 15:45:08.716708500 +0800
 @@ -138,7 +138,7 @@
  				*product_id = pid;
  				best_dist = dist;
